@@ -4,13 +4,23 @@
 
 Effective 30 December 2026.
 
-Mount TBR is a reading diary: a shelf of your books, reading dates, thoughts and quotes. It is published by Maksim Khoroshilov, IE, Armenia. In short: your shelf is kept on your phone. We have no servers, and we do not see your books.
+Mount TBR is a reading diary: a shelf of your books, reading dates, thoughts and quotes. It is published by Maksim Khoroshilov, IE, Armenia. In short: your shelf is kept on your phone. We have no servers for it, and we do not see your books.
 
 ## What the app keeps
 
 Only what you add yourself: books and their covers, your shelves, reading dates and marked pages, ratings, thoughts, quotes and photos of pages, the names of the people a book was lent to or borrowed from, goals, reminders and settings. All of it stays in the app's own folder on the phone.
 
-The app has no account or sign-up and no ads. It sends us nothing: no counters, no crash reports.
+The app has no account or sign-up, no ads and no crash reports. To us it sends one thing only: anonymous step counters, described in the next section.
+
+## Step counters
+
+To see which steps people find hard, we count how many reach each one: first start, the app opened on another day and after a week, the first book added by its barcode, by a search, typed in by hand or with a list, ten books on the shelf, a book begun, a book finished, a goal set, a thought or a quote kept, a book lent or borrowed, a picture saved or sent, a copy saved or sent, notifications allowed or refused, the free places on the shelf used up, the offer of the full version opened, the buy button tapped, the purchase completed, canceled, still being processed or failed, and for which reason: Google Play did not answer, takes no payments on this phone, does not sell the full version, or declined the payment. The app sends one short message for each step, once per install: the name of the step, the Mount TBR version, the language and region of the phone, and a yes-or-no mark of whether a shelf was on the phone before.
+
+The message holds no name, no address and no code that could identify the phone or the install. It holds nothing from your shelf: no titles or authors, no numbers of books, no dates, ratings, thoughts or quotes, no names of people. These messages cannot tell who you are, so “your” messages cannot be deleted separately either: there is no telling them from anyone else's.
+
+The messages are received by a small program in our Google account (Google Apps Script), and the numbers are kept in a Google spreadsheet. The transfer is encrypted (HTTPS). Google, as the host, may see the internet address (IP) while a message passes; we do not receive it and do not keep it. Google's privacy policy applies to the storage: https://policies.google.com/privacy
+
+The counters are on from the start. You can turn them off in Settings → Privacy → Anonymous counters. Then the app does not send them, anything not yet sent is erased, and steps passed while the counters are off are not sent later either. Without a connection the messages wait on the phone and go out once it is back.
 
 ## Looking up a book
 
@@ -37,7 +47,7 @@ The camera is used to read barcodes and to take a cover or a page when you ask f
 Only in three cases, and each is up to you:
 
 - you save or send a copy, a table (CSV), a PDF or a picture yourself. The file goes where you send it, and anyone who gets it can read it;
-- Google backup is on in your phone. Then Android itself keeps a copy of the shelf in your Google account, as it does for other apps; we have no access to it. Covers and photos are not part of that copy. You can turn backup off in the settings of the phone;
+- Google backup is on in your phone. Then Android itself keeps a copy of the shelf in your Google account, as it does for other apps; we have no access to it. Covers, photos and the step counters are not part of that copy. You can turn backup off in the settings of the phone;
 - you move your data from an old phone to a new one with Android's own tools. Then the shelf moves along with everything else.
 
 ## Reminders
@@ -62,7 +72,7 @@ Any book, quote, photo, loan or shelf can be deleted in the app. The app keeps t
 
 ## Children
 
-The app is made for a general audience, not for children in particular. It collects no data about anyone, whatever their age.
+The app is made for a general audience, not for children in particular. It does not ask how old you are, and the step counters hold nothing that tells who a person is, whatever their age.
 
 ## Changes
 
@@ -80,13 +90,23 @@ Questions about data and this policy: mvkhoroshilov@gmail.com
 
 Действует с 30 декабря 2026 года.
 
-Mount TBR — дневник чтения: полка ваших книг, даты чтения, мысли и цитаты. Его выпускает ИП Максим Хорошилов (Maksim Khoroshilov, IE), Армения. Коротко: ваша полка хранится на вашем телефоне. Серверов у нас нет, и ваших книг мы не видим.
+Mount TBR — дневник чтения: полка ваших книг, даты чтения, мысли и цитаты. Его выпускает ИП Максим Хорошилов (Maksim Khoroshilov, IE), Армения. Коротко: ваша полка хранится на вашем телефоне. Серверов для неё у нас нет, и ваших книг мы не видим.
 
 ## Что хранит приложение
 
 Только то, что вы внесли сами: книги и обложки, ваши полки, даты чтения и отметки страниц, оценки, мысли, цитаты и фото страниц, имена тех, кому вы дали книгу или у кого взяли, цели, напоминания и настройки. Всё это лежит в собственной папке приложения на телефоне.
 
-В приложении нет аккаунта, регистрации и рекламы. Нам оно не отправляет ничего: ни счётчиков, ни отчётов о сбоях.
+В приложении нет аккаунта и регистрации, рекламы и отчётов о сбоях. Нам оно отправляет только анонимные счётчики шагов, о них — в следующем разделе.
+
+## Счётчики шагов
+
+Чтобы видеть, на каком шаге людям трудно, мы считаем, сколько людей дошло до каждого: первый запуск, приложение открыто в другой день и через неделю, первая книга добавлена по штрихкоду, через поиск, вручную или списком, на полке десять книг, книга начата, книга дочитана, поставлена цель, записана мысль или цитата, книга дана или взята на время, сохранена или отправлена картинка, сохранена или отправлена копия, уведомления разрешены или запрещены, кончились бесплатные места на полке, открыто предложение полной версии, нажата кнопка покупки, покупка прошла, отменена, ещё обрабатывается или не удалась, и по какой причине: Google Play не ответил, не принимает платежи на этом телефоне, не продаёт полную версию или отклонил платёж. О каждом шаге приложение отправляет одно короткое сообщение, один раз за установку: название шага, версию Mount TBR, язык и регион телефона и отметку, была ли на телефоне полка раньше.
+
+В сообщении нет имени, адреса и кода, по которому можно узнать телефон или установку. С вашей полки в нём нет ничего: ни названий и авторов, ни номеров книг, ни дат, оценок, мыслей и цитат, ни имён. По этим сообщениям нельзя понять, кто вы, поэтому и удалить отдельно «ваши» невозможно: их не отличить от чужих.
+
+Сообщения принимает небольшая программа в нашем аккаунте Google (Google Apps Script), числа хранятся в таблице Google. Передача зашифрована (HTTPS). Google, у которого работает программа, может видеть сетевой адрес (IP), пока сообщение идёт; мы его не получаем и не храним. К хранению применяется политика конфиденциальности Google: https://policies.google.com/privacy
+
+Счётчики включены с самого начала. Их можно выключить: «Настройки» → «Приватность» → «Анонимные счётчики». Тогда приложение их не отправляет, ещё не отправленное стирается, а шаги, пройденные при выключенных счётчиках, не отправляются и потом. Без интернета сообщения ждут на телефоне и уходят, когда связь появится.
 
 ## Поиск книги
 
@@ -113,7 +133,7 @@ Mount TBR — дневник чтения: полка ваших книг, да�
 Только в трёх случаях, и каждый зависит от вас:
 
 - вы сами сохраняете или отправляете копию, таблицу (CSV), PDF или картинку. Файл попадает туда, куда вы его отправили, и прочесть его сможет тот, кто его получит;
-- на телефоне включено копирование Google. Тогда Android сам хранит копию полки в вашем аккаунте Google, как и у других приложений; доступа к ней у нас нет. Обложки и фото в эту копию не входят. Копирование можно выключить в настройках телефона;
+- на телефоне включено копирование Google. Тогда Android сам хранит копию полки в вашем аккаунте Google, как и у других приложений; доступа к ней у нас нет. Обложки, фото и счётчики шагов в эту копию не входят. Копирование можно выключить в настройках телефона;
 - вы переносите данные со старого телефона на новый средствами Android. Тогда полка переезжает вместе со всем остальным.
 
 ## Напоминания
@@ -138,7 +158,7 @@ Mount TBR — дневник чтения: полка ваших книг, да�
 
 ## Дети
 
-Приложение сделано для широкого круга читателей, а не специально для детей. Оно не собирает данных ни о ком, независимо от возраста.
+Приложение сделано для широкого круга читателей, а не специально для детей. Возраста оно не спрашивает, а в счётчиках шагов нет ничего, по чему можно узнать человека любого возраста.
 
 ## Изменения
 
